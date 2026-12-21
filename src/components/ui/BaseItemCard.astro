@@ -14,6 +14,7 @@ interface Props {
 }
 
 const { title, href, description, date, authors, extraInput, tags, externalUrl } = Astro.props;
+const externalLabel = externalUrl?.includes("github.com") ? "View on GitHub ↗" : "View ↗";
 ---
 
 <article class="card">
@@ -58,7 +59,7 @@ const { title, href, description, date, authors, extraInput, tags, externalUrl }
         externalUrl && (
             <div class="flex-shrink-0">
                 <a href={externalUrl} target="_blank" rel="noopener noreferrer" class="card-link">
-                    View
+                    {externalLabel}
                 </a>
             </div>
         )
