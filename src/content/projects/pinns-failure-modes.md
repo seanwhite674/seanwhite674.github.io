@@ -26,4 +26,4 @@ Scientific Computing case study completed as part of my M.Sc. in Mathematical Mo
 ## Links
 
 - [Code & visual walkthrough on GitHub](https://github.com/seanwhite674/PINNs)
-- [Full paper (PDF)](https://github.com/seanwhite674/PINNs/blob/main/docs/paper.pdf)
+- [Full report (PDF)](/docs/pinns-failure-modes-report.pdf)

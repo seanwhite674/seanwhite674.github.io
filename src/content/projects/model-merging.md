@@ -26,4 +26,4 @@ Special Topic project (*Theories of Deep Learning*, C6.5) completed as part of m
 ## Links
 
 - [Code & visual walkthrough on GitHub](https://github.com/seanwhite674/Model-Merging)
-- [Full paper (PDF)](https://github.com/seanwhite674/Model-Merging/blob/main/docs/paper.pdf)
+- [Full report (PDF)](/docs/model-merging-report.pdf)

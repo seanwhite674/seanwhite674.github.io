@@ -26,4 +26,4 @@ Dissertation completed as part of my M.Sc. in Mathematical Modelling and Scienti
 ## Links
 
 - [Code & visual walkthrough on GitHub](https://github.com/seanwhite674/Optimal-Chemical-Testing)
-- [Full thesis (PDF)](https://github.com/seanwhite674/Optimal-Chemical-Testing/blob/main/docs/thesis.pdf)
+- [Full thesis (PDF)](/docs/optimal-chemical-testing-thesis.pdf)
