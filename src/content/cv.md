@@ -7,10 +7,14 @@ experience:
     institution: "Imperial College London"
     period: "Sep 2026 – Present"
     description: "PhD as part of the StatML CDT, jointly supported by the UK Atomic Energy Authority (UKAEA)."
-  - role: "Student Researcher"
+  - role: "MSc Dissertation Researcher"
     institution: "Lhasa Limited, Oxford"
     period: "Jun 2026 – Sep 2026"
     description: "Collaborated with the Lhasa team to optimise the sequencing of chemical toxicity testing, supporting more efficient experimentation and better-informed decision-making."
+  - role: "Applied AI Engineer Intern"
+    institution: "Marqo (remote)"
+    period: "May 2026 – Aug 2026"
+    description: "Worked directly with clients to diagnose issues in retrieval and recommendation models, investigated multilingual tokenisation challenges in contrastive search pipelines, and built lightweight technical prototypes."
   - role: "Assistant Tutor (part-time)"
     institution: "University College Dublin"
     period: "Sep 2024 – Jun 2025"
@@ -28,9 +32,10 @@ education:
   - degree: "PhD, StatML CDT"
     institution: "Imperial College London and University of Oxford"
     period: "2026 – Present"
-  - degree: "MSc in Mathematical Modelling and Scientific Computing"
+  - degree: "MSc in Mathematical Modelling and Scientific Computing (Distinction)"
     institution: "University of Oxford"
     period: "2025 – 2026"
+    thesis: "Adaptive Sequential Testing with Local Chemical Context for Hazard Identification"
   - degree: "BSc in Applied and Computational Mathematics"
     institution: "University College Dublin"
     period: "2021 – 2025"
@@ -40,4 +45,7 @@ education:
 
 - Probabilistic machine learning
 - Python
-- Microsoft Excel
+- PyTorch
+- NumPy & SciPy
+- LaTeX
+- Git
