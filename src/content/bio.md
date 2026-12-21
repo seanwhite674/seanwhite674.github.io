@@ -11,7 +11,7 @@ I am a PhD student at Imperial College London and a visiting student at the Univ
 
 I am interested in how expensive simulations and multi-level testing can better inform decisions about a top-level system. My research uses probabilistic machine learning to develop verifiable, robust, and safe algorithms for critical systems.
 
-My prior work spans Bayesian sequential experimental design, scientific machine learning, and optimisation geometry — see my [projects](/projects) or download my [CV (PDF)](/cv.pdf).
+My prior work spans Bayesian sequential experimental design, scientific machine learning, and optimisation geometry — see my [projects](/projects) or view my [CV](/cv).
 
 ## Education
 
