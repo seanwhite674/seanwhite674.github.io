@@ -11,7 +11,7 @@ experience:
     institution: "Lhasa Limited, Oxford"
     period: "Jun 2026 – Sep 2026"
     description: "Collaborated with the Lhasa team to optimise the sequencing of chemical toxicity testing, supporting more efficient experimentation and better-informed decision-making."
-  - role: "Applied AI Engineer Intern"
+  - role: "Applied AI Intern"
     institution: "Marqo (remote)"
     period: "May 2026 – Aug 2026"
     description: "Marqo develops multimodal vector search and recommendation systems. Worked with clients and internal teams on model evaluation, tokenisation challenges, and exploratory prototypes."
